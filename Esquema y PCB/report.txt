@@ -1,0 +1,173 @@
+Info: Procesando el símbolo 'HumedadHD-38:TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal'.
+Info: Procesando el símbolo 'J3:Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical_SMD_Pin1Right'.
+Info: Procesando el símbolo 'J2:Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical_SMD_Pin1Right'.
+Info: Procesando el símbolo 'Humedad_v1.2:TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal'.
+Info: Procesando el símbolo 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Procesando el símbolo 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Procesando el símbolo 'R3:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Procesando el símbolo 'Sensor_pH1:TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal'.
+Info: Procesando el símbolo 'Sensor_temp1:TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal'.
+Nombre de hoja HumedadHD-38 actualizado a '/'.
+Archivo de hoja HumedadHD-38 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella HumedadHD-38 actualizados a 'TerminalBlock*:*'.
+Añadir red /GND.
+HumedadHD-38 pin 2 conectado a /GND.
+Añadir red /3V3.
+HumedadHD-38 pin 1 conectado a /3V3.
+Añadir red /D35.
+HumedadHD-38 pin 3 conectado a /D35.
+Añadir red unconnected-(HumedadHD-38-Pin_4-Pad4).
+HumedadHD-38 pin 4 conectado a unconnected-(HumedadHD-38-Pin_4-Pad4).
+Se actualizaron los metadatos de unidad de HumedadHD-38.
+Añadir Humedad_v1.2 (huella 'TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal').
+Indicador de referencia cambiado de REF** a Humedad_v1.2.
+Valor Humedad_v1.2 cambiado de TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal a Screw_Terminal_01x03.
+Asociación de símbolos Humedad_v1.2 actualizada de  a /8c1897d7-f6aa-4003-a14f-a63943891e9e.
+Actualizados Humedad_v1.2 campos.
+Nombre de hoja Humedad_v1.2 actualizado a '/'.
+Archivo de hoja Humedad_v1.2 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella Humedad_v1.2 actualizados a 'TerminalBlock*:*'.
+Añadir red /D34.
+Humedad_v1.2 pin 3 conectado a /D34.
+Humedad_v1.2 pin 1 conectado a /3V3.
+Humedad_v1.2 pin 2 conectado a /GND.
+Se actualizaron los metadatos de unidad de Humedad_v1.2.
+Añadir J2 (huella 'Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical_SMD_Pin1Right').
+Indicador de referencia cambiado de REF** a J2.
+Valor J2 cambiado de PinSocket_1x15_P2.54mm_Vertical_SMD_Pin1Right a Conn_01x15_Pin.
+Asociación de símbolos J2 actualizada de  a /f471bd1c-570f-4f8b-b425-dff887471a05.
+Actualizados J2 campos.
+Nombre de hoja J2 actualizado a '/'.
+Archivo de hoja J2 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella J2 actualizados a 'Connector*:*_1x??_*'.
+J2 pin 5 conectado a /D35.
+Añadir red /VN.
+J2 pin 3 conectado a /VN.
+Añadir red /D33.
+J2 pin 7 conectado a /D33.
+Añadir red /EN.
+J2 pin 1 conectado a /EN.
+J2 pin 4 conectado a /D34.
+Añadir red /VP.
+J2 pin 2 conectado a /VP.
+Añadir red /VIN.
+J2 pin 15 conectado a /VIN.
+Añadir red /D25.
+J2 pin 8 conectado a /D25.
+J2 pin 14 conectado a /GND.
+Añadir red /D12.
+J2 pin 12 conectado a /D12.
+Añadir red /D27.
+J2 pin 10 conectado a /D27.
+Añadir red /D13.
+J2 pin 13 conectado a /D13.
+Añadir red /D32.
+J2 pin 6 conectado a /D32.
+Añadir red /D14.
+J2 pin 11 conectado a /D14.
+Añadir red /D26.
+J2 pin 9 conectado a /D26.
+Se actualizaron los metadatos de unidad de J2.
+Añadir J3 (huella 'Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical_SMD_Pin1Right').
+Indicador de referencia cambiado de REF** a J3.
+Valor J3 cambiado de PinSocket_1x15_P2.54mm_Vertical_SMD_Pin1Right a Conn_01x15_Pin.
+Asociación de símbolos J3 actualizada de  a /94cc8b52-59b3-4592-bc77-22887006427a.
+Actualizados J3 campos.
+Nombre de hoja J3 actualizado a '/'.
+Archivo de hoja J3 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella J3 actualizados a 'Connector*:*_1x??_*'.
+Añadir red /D19.
+J3 pin 6 conectado a /D19.
+J3 pin 14 conectado a /GND.
+Añadir red /TX0.
+J3 pin 3 conectado a /TX0.
+Añadir red /D2.
+J3 pin 12 conectado a /D2.
+Añadir red /D18.
+J3 pin 7 conectado a /D18.
+Añadir red /D22.
+J3 pin 2 conectado a /D22.
+Añadir red /D21.
+J3 pin 5 conectado a /D21.
+Añadir red /D15.
+J3 pin 13 conectado a /D15.
+Añadir red /D4.
+J3 pin 11 conectado a /D4.
+Añadir red /RX0.
+J3 pin 4 conectado a /RX0.
+Añadir red /D23.
+J3 pin 1 conectado a /D23.
+Añadir red /D16.
+J3 pin 10 conectado a /D16.
+Añadir red /D17.
+J3 pin 9 conectado a /D17.
+J3 pin 15 conectado a /3V3.
+Añadir red /D5.
+J3 pin 8 conectado a /D5.
+Se actualizaron los metadatos de unidad de J3.
+Añadir HumedadHD-38 (huella 'TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal').
+Añadir R1 (huella 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Indicador de referencia cambiado de REF** a R1.
+Valor R1 cambiado de R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal a 4.7k.
+Asociación de símbolos R1 actualizada de  a /2ca838b8-10f6-4518-885e-05f12362d24c.
+Actualizados R1 campos.
+Nombre de hoja R1 actualizado a '/'.
+Archivo de hoja R1 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella R1 actualizados a 'R_*'.
+R1 pin 1 conectado a /3V3.
+R1 pin 2 conectado a /D4.
+Se actualizaron los metadatos de unidad de R1.
+Indicador de referencia cambiado de REF** a HumedadHD-38.
+Añadir R2 (huella 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Indicador de referencia cambiado de REF** a R2.
+Valor R2 cambiado de R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal a 10k.
+Asociación de símbolos R2 actualizada de  a /2b3d147a-eb08-4969-bc6b-f44d9b52e97b.
+Actualizados R2 campos.
+Nombre de hoja R2 actualizado a '/'.
+Archivo de hoja R2 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella R2 actualizados a 'R_*'.
+Añadir red Net-(Sensor_pH1-Pin_3).
+R2 pin 1 conectado a Net-(Sensor_pH1-Pin_3).
+R2 pin 2 conectado a /D32.
+Se actualizaron los metadatos de unidad de R2.
+Valor HumedadHD-38 cambiado de TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal a Screw_Terminal_01x04.
+Añadir R3 (huella 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Indicador de referencia cambiado de REF** a R3.
+Valor R3 cambiado de R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal a 10k.
+Asociación de símbolos R3 actualizada de  a /80ca632f-4eef-4296-8c89-02e02df43ce4.
+Actualizados R3 campos.
+Nombre de hoja R3 actualizado a '/'.
+Archivo de hoja R3 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella R3 actualizados a 'R_*'.
+R3 pin 2 conectado a /GND.
+R3 pin 1 conectado a /D32.
+Se actualizaron los metadatos de unidad de R3.
+Asociación de símbolos HumedadHD-38 actualizada de  a /032296db-a563-47d5-a75d-66fb74b72346.
+Añadir Sensor_pH1 (huella 'TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal').
+Indicador de referencia cambiado de REF** a Sensor_pH1.
+Valor Sensor_pH1 cambiado de TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal a Screw_Terminal_01x03.
+Asociación de símbolos Sensor_pH1 actualizada de  a /d7c5e8cb-df23-4bb6-bc21-27b3dfecb2ee.
+Actualizados Sensor_pH1 campos.
+Nombre de hoja Sensor_pH1 actualizado a '/'.
+Archivo de hoja Sensor_pH1 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella Sensor_pH1 actualizados a 'TerminalBlock*:*'.
+Sensor_pH1 pin 3 conectado a Net-(Sensor_pH1-Pin_3).
+Sensor_pH1 pin 1 conectado a /VIN.
+Sensor_pH1 pin 2 conectado a /GND.
+Se actualizaron los metadatos de unidad de Sensor_pH1.
+Actualizados HumedadHD-38 campos.
+Añadir Sensor_temp1 (huella 'TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal').
+Indicador de referencia cambiado de REF** a Sensor_temp1.
+Valor Sensor_temp1 cambiado de TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal a Screw_Terminal_01x03.
+Asociación de símbolos Sensor_temp1 actualizada de  a /773e3e31-5d01-4e6e-bb83-6e5d12e971aa.
+Actualizados Sensor_temp1 campos.
+Nombre de hoja Sensor_temp1 actualizado a '/'.
+Archivo de hoja Sensor_temp1 actualizado a 'P.A.B.L.I.T.O..kicad_sch'.
+Filtros de huella Sensor_temp1 actualizados a 'TerminalBlock*:*'.
+Sensor_temp1 pin 3 conectado a /D4.
+Sensor_temp1 pin 2 conectado a /GND.
+Sensor_temp1 pin 1 conectado a /3V3.
+Se actualizaron los metadatos de unidad de Sensor_temp1.
+
+
+Info: Número de avisos: 0, errores: 0.
